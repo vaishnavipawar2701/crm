@@ -1,27 +1,23 @@
 const express = require("express");
 const path = require("path");
-const bodyParser = require("body-parser");
 
 const app = express();
-const PORT = 3000;
 
-// Middleware
-app.use(bodyParser.urlencoded({ extended: true }));
-app.use(bodyParser.json());
-
-// Static Folder
-app.use(express.static(path.join(__dirname, "public")));
-
-// View Engine
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));
 
-// Home Route
-app.get("/", (req, res) => {
-    res.send("🚀 CRM Project Running Successfully");
-});
+// Public folder
+app.use(express.static(path.join(__dirname, "public")));
 
-// Start Server
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+const routes = require("./routes");
+
+app.use("/", routes);
+
+const PORT = 5000;
+
 app.listen(PORT, () => {
-    console.log(`Server running at http://localhost:${PORT}`);
+    console.log(`Server running on http://localhost:${PORT}`);
 });
