@@ -924,48 +924,447 @@
         </div>
 
         <!--- Sidenav Menu -->
-        <div id="sidenav-menu">
-            <ul class="side-nav">
-                <li class="side-nav-title mt-2" data-lang="main">Main</li>
+      
+<div id="sidenav-menu">
+  <ul class="side-nav">
+
+    <!-- Main -->
+    <li class="side-nav-title mt-2">
+      Main
+    </li>
+
+    <!-- Dashboard -->
+    <li class="side-nav-item">
+      <a href="/dashboard" class="side-nav-link">
+
+        <span class="menu-icon">
+          <i class="ti ti-dashboard"></i>
+        </span>
+
+        <span class="menu-text">
+          Dashboard
+        </span>
+
+      </a>
+    </li>
+
+
+    <!-- Features And Modules -->
+    <li class="side-nav-title mt-2">
+      Features And Modules
+    </li>
+
+
+    <!-- HRM -->
+    <li class="side-nav-item">
+
+      <a data-bs-toggle="collapse"
+         href="#hrm"
+         aria-expanded="false"
+         aria-controls="hrm"
+         class="side-nav-link">
+
+        <span class="menu-icon">
+          <i class="ti ti-accessible"></i>
+        </span>
+
+        <span class="menu-text">
+          HRM
+        </span>
+
+        <span class="menu-arrow"></span>
+
+      </a>
+
+      <div class="collapse" id="hrm">
+
+        <ul class="sub-menu">
+
+          <li class="side-nav-item">
+            <a href="/departments" class="side-nav-link">
+              <span class="menu-text">
+                Departments
+              </span>
+            </a>
+          </li>
+
+          <li class="side-nav-item">
+            <a href="/staff" class="side-nav-link">
+              <span class="menu-text">
+                Our Staff
+              </span>
+            </a>
+          </li>
+
+          <li class="side-nav-item">
+
+            <a data-bs-toggle="collapse"
+               href="#staffs"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Documentation
+              </span>
+
+              <span class="menu-arrow"></span>
+
+            </a>
+
+            <div class="collapse" id="staffs">
+
+              <ul class="sub-menu">
+
                 <li class="side-nav-item">
-                    <a data-bs-toggle="collapse" href="#dashboards" aria-expanded="false" aria-controls="dashboards" class="side-nav-link">
-                        <span class="menu-icon"><i class="ti ti-dashboard"></i></span>
-                        <span class="menu-text" data-lang="dashboards">Dashboard</span>
-                        <span class="menu-arrow"></span>
-                    </a>
-                    <!-- <div class="collapse" id="dashboards">
-                        <ul class="sub-menu">
-                            <li class="side-nav-item">
-                                <a href="index.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="dashboard-ecommerce">Ecommerce</span>
-                                </a>
-                            </li>
-                            <li class="side-nav-item">
-                                <a href="dashboard-analytics.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="dashboard-analytics">Analytics</span>
-                                </a>
-                            </li>
-                            <li class="side-nav-item">
-                                <a href="dashboard-crm.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="dashboard-crm">CRM</span>
-                                </a>
-                            </li>
-                            <li class="side-nav-item">
-                                <a href="dashboard-finance.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="dashboard-finance">Finance</span>
-                                </a>
-                            </li>
-                            <li class="side-nav-item">
-                                <a href="dashboard-projects.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="dashboard-projects">Projects</span>
-                                </a>
-                            </li>
-                        </ul>
-                    </div> -->
+                  <a href="/staff/offer-letter"
+                     class="side-nav-link">
+
+                    <span class="menu-text">
+                      Offer Letter
+                    </span>
+
+                  </a>
                 </li>
-                <li class="side-nav-title mt-2" data-lang="apps">Apps</li>
-               
-    </div>
+
+              </ul>
+
+            </div>
+
+          </li>
+
+        </ul>
+
+      </div>
+
+    </li>
+
+
+    <!-- Sales & Marketing -->
+    <li class="side-nav-item">
+
+      <a data-bs-toggle="collapse"
+         href="#projects"
+         aria-expanded="false"
+         aria-controls="projects"
+         class="side-nav-link">
+
+        <span class="menu-icon">
+          <i class="ti ti-briefcase"></i>
+        </span>
+
+        <span class="menu-text">
+          Sales & Marketing
+        </span>
+
+        <span class="menu-arrow"></span>
+
+      </a>
+
+      <div class="collapse" id="projects">
+
+        <ul class="sub-menu">
+
+          <li class="side-nav-item">
+            <a href="/leads" class="side-nav-link">
+              <span class="menu-text">
+                All Leads
+              </span>
+            </a>
+          </li>
+
+          <li class="side-nav-item">
+            <a href="/leads/followups"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Follow-ups & Meetings
+              </span>
+
+            </a>
+          </li>
+
+          <li class="side-nav-item">
+            <a href="/quotation"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Quotation
+              </span>
+
+            </a>
+          </li>
+
+          <li class="side-nav-item">
+            <a href="/invoice"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Invoices
+              </span>
+
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </li>
+
+
+    <!-- Clients -->
+    <li class="side-nav-item">
+
+      <a href="/clients"
+         class="side-nav-link">
+
+        <span class="menu-icon">
+          <i class="ti ti-users"></i>
+        </span>
+
+        <span class="menu-text">
+          Clients
+        </span>
+
+      </a>
+
+    </li>
+
+
+    <!-- Accounts -->
+    <li class="side-nav-item">
+
+      <a data-bs-toggle="collapse"
+         href="#accounts"
+         aria-expanded="false"
+         aria-controls="accounts"
+         class="side-nav-link">
+
+        <span class="menu-icon">
+          <i class="ti ti-invoice"></i>
+        </span>
+
+        <span class="menu-text">
+          Accounts
+        </span>
+
+        <span class="menu-arrow"></span>
+
+      </a>
+
+      <div class="collapse" id="accounts">
+
+        <ul class="sub-menu">
+
+          <li class="side-nav-item">
+            <a href="/expenses"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Expenses
+              </span>
+
+            </a>
+          </li>
+
+          <li class="side-nav-item">
+            <a href="/insights"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Business Insights
+              </span>
+
+            </a>
+          </li>
+
+          <li class="side-nav-item">
+            <a href="/accounts"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Dashboard
+              </span>
+
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </li>
+
+
+    <!-- Delivery Challan -->
+    <li class="side-nav-item">
+
+      <a href="/deliveryChallan"
+         class="side-nav-link">
+
+        <span class="menu-icon">
+          <i class="ti ti-truck"></i>
+        </span>
+
+        <span class="menu-text">
+          Delivery Challan
+        </span>
+
+      </a>
+
+    </li>
+
+
+    <!-- Production Orders -->
+    <li class="side-nav-item">
+
+      <a href="/order-processing/all"
+         class="side-nav-link">
+
+        <span class="menu-icon">
+          <i class="ti ti-components"></i>
+        </span>
+
+        <span class="menu-text">
+          Production Orders
+        </span>
+
+      </a>
+
+    </li>
+
+
+    <!-- Inventory -->
+    <li class="side-nav-item">
+
+      <a data-bs-toggle="collapse"
+         href="#inventory"
+         aria-expanded="false"
+         aria-controls="inventory"
+         class="side-nav-link">
+
+        <span class="menu-icon">
+          <i class="ti ti-category"></i>
+        </span>
+
+        <span class="menu-text">
+          Inventory
+        </span>
+
+        <span class="menu-arrow"></span>
+
+      </a>
+
+      <div class="collapse" id="inventory">
+
+        <ul class="sub-menu">
+
+          <li class="side-nav-item">
+            <a href="/Inventory/dashboard"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Dashboard
+              </span>
+
+            </a>
+          </li>
+
+          <li class="side-nav-item">
+            <a href="/Inventory/groups"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Stock Group
+              </span>
+
+            </a>
+          </li>
+
+          <li class="side-nav-item">
+            <a href="/configuration#uomlist"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                UOM List
+              </span>
+
+            </a>
+          </li>
+
+          <li class="side-nav-item">
+            <a href="/Inventory/stock-items"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Stock Items
+              </span>
+
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </li>
+
+
+    <!-- Configuration -->
+    <li class="side-nav-item">
+
+      <a data-bs-toggle="collapse"
+         href="#configuration"
+         aria-expanded="false"
+         aria-controls="configuration"
+         class="side-nav-link">
+
+        <span class="menu-icon">
+          <i class="ti ti-clipboard-list"></i>
+        </span>
+
+        <span class="menu-text">
+          Configuration
+        </span>
+
+        <span class="menu-arrow"></span>
+
+      </a>
+
+      <div class="collapse" id="configuration">
+
+        <ul class="sub-menu">
+
+          <li class="side-nav-item">
+            <a href="/configuration"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Products & Q. Headings
+              </span>
+
+            </a>
+          </li>
+
+          <li class="side-nav-item">
+            <a href="/configuration/formulas"
+               class="side-nav-link">
+
+              <span class="menu-text">
+                Formulas & Other
+              </span>
+
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </li>
+
+  </ul>
+</div>
+
 </div>
 <!-- Sidenav Menu End -->
 
